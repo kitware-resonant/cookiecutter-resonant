@@ -283,8 +283,8 @@ provides-extras = ["allauth", "celery"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "tox", specifier = "==4.67.15" },
-    { name = "tox-uv", specifier = "==1.37.9" },
+    { name = "tox", specifier = "==4.68.0" },
+    { name = "tox-uv", specifier = "==1.38.0" },
 ]
 lint = [{ name = "ruff", specifier = "==0.17.6" }]
 type = [
@@ -651,7 +651,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.67.15"
+version = "4.68.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -666,34 +666,34 @@ dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6e/71/3187e0915c305605d00736e81523e4a240e66249579e1556a8475d05ba33/tox-4.67.15.tar.gz", hash = "sha256:70307cf6cc0a328ca766dc8c20939c697af48d4df2d4bd0c93531eb3be50295d", size = 469602, upload-time = "2026-11-17T22:39:28.995Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/23/0b/ed8bc39982b46823a328e6ab019ac8142952ed5ea20e36cad0c3f598cf6f/tox-4.68.0.tar.gz", hash = "sha256:a095223adfe4aa5acad5eafe9b18852fad2bcd28eb24e5ecf31bd3427198e80a", size = 536870, upload-time = "2026-12-09T02:12:10.879Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3d/f8/be922c5cdb9d1429e2d45014a3a7eb153293fe693f3f0bb360b466e634f8/tox-4.67.15-py3-none-any.whl", hash = "sha256:963219a3c5e4544408b19087b0c1a41932fc792d9ae0c40438aec4e88c48c676", size = 372450, upload-time = "2026-11-17T22:39:27.517Z" },
+    { url = "https://files.pythonhosted.org/packages/de/74/f5f3ba120ce9eb65de7c4c06758287ac2a4100189f3feabcf41fd35c136c/tox-4.68.0-py3-none-any.whl", hash = "sha256:4c573ee05ef70faa964990e90a1fc8f4e0f81b0b5f173c4eedd51437ca9e0b92", size = 404769, upload-time = "2026-12-09T02:12:08.915Z" },
 ]
 
 [[package]]
 name = "tox-uv"
-version = "1.37.9"
+version = "1.38.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tox-uv-bare" },
     { name = "uv" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/21/1b/60a92908e89730b9a85240e171b7f6cd7f3ef1b8b4ae222fddcced60fd7d/tox_uv-1.37.9-py3-none-any.whl", hash = "sha256:c3a16f891115341fe751f50c4657b6bc449304e5917f3e35b7930cc6d75905c2", size = 65878, upload-time = "2026-11-18T01:41:15.183Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/23/9545b0a2613096f62493ffb889c5fcbc9553d3b28b78d88ff918bd5a132f/tox_uv-1.38.0-py3-none-any.whl", hash = "sha256:e761a031c4278e2edc2efdf4106f3ea1f6dedb79631ef44a95d0e1d8ae586c2c", size = 66380, upload-time = "2026-12-09T02:23:48.273Z" },
 ]
 
 [[package]]
 name = "tox-uv-bare"
-version = "1.37.9"
+version = "1.38.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "tox" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8a/d3/43985230bef3a49720fd2591dd3fe72ef7ca9ff1dab538bce29af4e9223f/tox_uv_bare-1.37.9.tar.gz", hash = "sha256:ea95c452c8b6db9e1e1015aa5daea6c182e9dff67484436f2e66e7db0cbbfebc", size = 40996, upload-time = "2026-11-18T01:41:18.165Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/b2/4d3fc5d92a01709b9ec81a5a8067949e1741255fa62bc670401a14f6a255/tox_uv_bare-1.38.0.tar.gz", hash = "sha256:e355c15ed8d6ddffefa171f381b3e16481f494ab84c365d4676cd60ac2033e33", size = 43655, upload-time = "2026-12-09T02:23:50.734Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/12/59/df40cf652996a048c2b93db816d754e7a5f94e34844143e0a14549f3eebc/tox_uv_bare-1.37.9-py3-none-any.whl", hash = "sha256:49fa9f73999b03f9b0baa3f484d1b03e8eef3ea2682a1927fb928c3a9f0aa468", size = 82843, upload-time = "2026-11-18T01:41:16.424Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/7d/497309a3ed078efff24920a3d0d603ad1bdd691721aad9a83a7772e7b1bd/tox_uv_bare-1.38.0-py3-none-any.whl", hash = "sha256:ba166b3ca7f98a7ecda3c9d774b8b4b72db0d72bbec10e33266ca1d0cdea2957", size = 84392, upload-time = "2026-12-09T02:23:49.475Z" },
 ]
 
 [[package]]
