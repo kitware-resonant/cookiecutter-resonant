@@ -13,7 +13,7 @@ if TYPE_CHECKING:
     from django.http import HttpResponse
 
 
-class GalleryView(ListView):
+class GalleryView(ListView[Image]):
     queryset = Image.objects.order_by("created")
     template_name = "{{ core_app_name }}/gallery.html"
     paginate_by = 20

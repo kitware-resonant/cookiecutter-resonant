@@ -14,7 +14,7 @@ from {{ python_package_name }}.{{ core_app_name }}.rest.user import UserSerializ
 from {{ python_package_name }}.{{ core_app_name }}.tasks import image_compute_checksum
 
 
-class ImageSerializer(serializers.ModelSerializer):
+class ImageSerializer(serializers.ModelSerializer[Image]):
     class Meta:
         model = Image
         fields = ["id", "name", "checksum", "created", "owner"]
@@ -23,7 +23,7 @@ class ImageSerializer(serializers.ModelSerializer):
     owner = UserSerializer()
 
 
-class ImageViewSet(ReadOnlyModelViewSet):
+class ImageViewSet(ReadOnlyModelViewSet[Image]):
     queryset = Image.objects.all()
 
     permission_classes = [IsAuthenticatedOrReadOnly]
