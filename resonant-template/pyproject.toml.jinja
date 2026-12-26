@@ -94,9 +94,9 @@ ignore = [
   # Incompatible with formatter
   # https://docs.astral.sh/ruff/formatter/#conflicting-lint-rules
   "COM812", # missing-trailing-comma
-  "COM819", # prohibited-trailing-comma
+  "COM819", # unnecessary-trailing-comma
   "D206", # docstring-tab-indentation
-  "D300", # triple-single-quotes
+  "D300", # unconventional-docstring-quotes
   "E111", # indentation-with-invalid-multiple
   "E114", # indentation-with-invalid-multiple-comment
   "E117", # over-indented
@@ -107,8 +107,8 @@ ignore = [
 
   # Incompatible with Django
   "A003", # builtin-attribute-shadowing
-  "ARG001", # unused-function-argument
-  "ARG002", # unused-method-argument
+  "ARG001", # unused-function-parameter
+  "ARG002", # unused-method-parameter
   "RUF012", # mutable-class-default
 
   # Overly burdensome
@@ -119,13 +119,13 @@ ignore = [
   "ERA001", # commented-out-code
   "FIX", # flake8-fixme
   "PLR2004", # magic-value-comparison
-  "RET505", # superfluous-else-return
-  "RET506", # superfluous-else-raise
-  "RET507", # superfluous-else-continue
-  "RET508", # superfluous-else-break
+  "RET505", # unnecessary-else-after-return
+  "RET506", # unnecessary-else-after-raise
+  "RET507", # unnecessary-else-after-continue
+  "RET508", # unnecessary-else-after-break
   "TD002", # missing-todo-author
   "TD003", # missing-todo-link
-  "TRY003", # raise-vanilla-args
+  "TRY003", # raise-exception-with-message
 
   # Project-specific
 ]
@@ -137,8 +137,8 @@ ignore = [
   "RUF012", # mutable-class-default
 ]
 "**/settings/**" = [
-  "F403", # undefined-local-with-import-star
-  "F405", # undefined-local-with-import-star-usage
+  "F403", # star-import
+  "F405", # possibly-undefined-name-with-star-import
 ]
 "**/settings/{development,testing}.py" = [
   "S105", # hardcoded-password-string
@@ -147,8 +147,8 @@ ignore = [
   "DJ007", # django-all-with-model-form
   "DJ008", # django-model-without-dunder-str
   "INP001", # implicit-namespace-package
-  "PLR0913", # too-many-arguments
-  "PLR0917", # too-many-positional-arguments
+  "PLR0913", # too-many-parameters
+  "PLR0917", # too-many-positional-parameters
   "S", # flake8-bandit
   "SLF001", # private-member-access
 ]
