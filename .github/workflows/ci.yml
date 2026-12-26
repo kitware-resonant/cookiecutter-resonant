@@ -43,7 +43,7 @@ jobs:
       postgres:
         # Postgres depends on the OS locale for collation.
         # Alpine provides locales differently, so for better dev-prod parity, don't use it.
-        image: postgres:18.6
+        image: postgres:19.0
         env:
           POSTGRES_DB: django
           POSTGRES_PASSWORD: postgres
