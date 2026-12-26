@@ -33,7 +33,8 @@ sentry_sdk.init(
     release=env.str("DJANGO_SENTRY_RELEASE", default=None),
     integrations=[
         sentry_sdk.integrations.logging.LoggingIntegration(
-            level=logging.INFO,
+            # Don't send Sentry Logs, only breadcrumbs and events
+            level=None,
             event_level=logging.WARNING,
         ),
         sentry_sdk.integrations.django.DjangoIntegration(),
@@ -42,8 +43,5 @@ sentry_sdk.init(
     ],
     # "project_root" defaults to the CWD, but for safety, don't assume that will be set correctly
     project_root=str(BASE_DIR),
-    # Send traces for non-exception events too
-    attach_stacktrace=True,
-    # Submit request User info from Django
-    send_default_pii=True,
+    data_collection={"stack_frame_variables": {"mode": "denylist"}},
 )
