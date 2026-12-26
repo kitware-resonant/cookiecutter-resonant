@@ -31,7 +31,7 @@ dependencies = [
   # Production-only
   "django-s3-file-field[s3]>=0",
   "django-storages[s3]>=0",
-  "sentry-sdk[celery,django,pure_eval]>=0",
+  "sentry-sdk[pure_eval]>=0",
   {% if use_asgi %}"uvicorn>=0",{% else %}"gunicorn>=0",{% endif %}
 ]
 
